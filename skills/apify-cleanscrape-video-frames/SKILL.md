@@ -50,7 +50,7 @@ Check the current [Pricing tab](https://apify.com/cleanscrape/video-frame-extrac
 5. Download the default dataset (frames) through `GET /v2/datasets/{defaultDatasetId}/items?format=json&offset=0&limit=1000`; the `videos` dataset is in the run's `storageIds.datasets`. Images are in the default key-value store as `frame-001-0001.jpg` (video 1, frame 1) and `contact-sheet-001.jpg`; each row's `imageUrl` opens the file (signed when the account's storage is private). Read `SUMMARY` from the same store.
 6. Preserve partial results and report their limits. Do not silently raise the budget or memory, create a schedule or retry an interrupted run.
 
-The public examples show typical setups: [one frame per scene](https://apify.com/cleanscrape/video-frame-extractor/examples/scene-change-frames-from-a-film), [one thumbnail per video](https://apify.com/cleanscrape/video-frame-extractor/examples/one-thumbnail-per-video), [a frame every 10 seconds for AI vision](https://apify.com/cleanscrape/video-frame-extractor/examples/video-frames-every-10-seconds-for-ai), [frames at exact timestamps](https://apify.com/cleanscrape/video-frame-extractor/examples/video-frames-at-exact-timestamps) and [every cut in a clip](https://apify.com/cleanscrape/video-frame-extractor/examples/precise-scene-detection).
+The public examples show typical setups: [one frame per scene](https://apify.com/cleanscrape/video-frame-extractor/examples/scene-change-frames-from-a-film) and [a frame every 10 seconds for AI vision](https://apify.com/cleanscrape/video-frame-extractor/examples/video-frames-every-10-seconds-for-ai).
 
 ## Read the output correctly
 
