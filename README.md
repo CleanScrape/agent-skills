@@ -8,7 +8,7 @@ These skills give an AI assistant the inputs, field definitions and analysis ste
 
 ## Choose a task
 
-Thirty-eight focused skills, one for each CleanScrape Actor. Use the one that fits the task rather than installing everything by default.
+Forty focused skills, one for each CleanScrape Actor. Use the one that fits the task rather than installing everything by default.
 
 | Task | Skill | What you get |
 | --- | --- | --- |
@@ -17,6 +17,8 @@ Thirty-eight focused skills, one for each CleanScrape Actor. Use the one that fi
 | Map Your Show exhibitor research | [Map Your Show exhibitor research](skills/apify-cleanscrape-exhibitor-research/SKILL.md) | Sourced shortlists and careful interpretation of directory changes |
 | Shopify product-review research | [Shopify product-review research](skills/apify-cleanscrape-shopify-reviews/SKILL.md) | Judge.me and Okendo feedback with product-group attribution |
 | AliExpress product reviews | [AliExpress product review research](skills/apify-cleanscrape-aliexpress-reviews/SKILL.md) | Ratings, text and translation, photos, country and variant, rating summaries per product and only-new reviews between runs |
+| Chrome Web Store reviews | [Chrome Web Store extension review research](skills/apify-cleanscrape-chrome-web-store-reviews/SKILL.md) | Extension reviews with rating, text, version and developer reply, users and permissions per extension and only-new reviews between runs |
+| App Store and Google Play top charts | [App Store and Google Play top chart research](skills/apify-cleanscrape-app-store-top-charts/SKILL.md) | Top free, paid and grossing charts by country and category, with rating, installs, price and rank changes between runs |
 | Google News and publisher-feed research | [Google News and publisher-feed research](skills/apify-cleanscrape-news-research/SKILL.md) | A sourced brief with link status and coverage notes |
 | Pinterest content and destination research | [Pinterest content and destination research](skills/apify-cleanscrape-pinterest-research/SKILL.md) | Content themes and destination-domain tables |
 | Google Hotels stay and offer comparison | [Google Hotels stay and offer comparison](skills/apify-cleanscrape-hotel-comparison/SKILL.md) | Same-stay hotel and provider-offer comparisons |
@@ -136,6 +138,8 @@ The videos demonstrate the Actors, not a recording of these agent skills being e
 | [Map Your Show exhibitors](https://apify.com/cleanscrape/event-exhibitor-monitor) | A supported event directory |
 | [Shopify product reviews](https://apify.com/cleanscrape/shopify-reviews-scraper) | Product links using supported Judge.me or Okendo integrations |
 | [AliExpress product reviews](https://apify.com/cleanscrape/aliexpress-reviews-scraper) | Product links, IDs or share links, or a search |
+| [Chrome Web Store reviews](https://apify.com/cleanscrape/chrome-web-store-reviews-scraper) | Extension links, IDs or names |
+| [App Store and Google Play top charts](https://apify.com/cleanscrape/app-store-google-play-top-charts) | Charts, countries and categories |
 | [Google News](https://apify.com/cleanscrape/google-news-scraper) | News queries or supported feed inputs |
 | [Pinterest](https://apify.com/cleanscrape/pinterest-scraper) | Supported search or pin inputs |
 | [Google Hotels](https://apify.com/cleanscrape/google-hotels-scraper) | Destination and stay details |
