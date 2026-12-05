@@ -39,7 +39,7 @@ No login or account on any job site is used, and none should be requested. Do no
 
 ## Cost and permission
 
-Reference price: $2.95 per 1,000 jobs saved since October 21, 2026 (Bronze $2.655, Silver $2.5075, Gold and higher $2.36). At the base price, 50 saved jobs cost about $0.15 and 150 about $0.44. No startup event; platform usage is included. Check current Pricing before starting a paid run. Saved rows remain billable if collection later stops.
+Reference price: $2.95 per 1,000 jobs saved since October 21, 2026 (Bronze $2.655, Silver $2.5075, Gold and higher $2.36). At the base price, 50 saved jobs cost about $0.15 and 150 about $0.44. Monitoring runs (`onlyNewJobs` on) also pay $6 per 1,000 searches checked since November 22, 2026 (Bronze $5.40, Silver $5.10, Gold and higher $4.80): once per search per run, also when nothing is new. Runs without monitoring never pay it. No startup event; platform usage is included. Check current Pricing before starting a paid run. Saved rows remain billable if collection later stops.
 
 Check the current [Pricing tab](https://apify.com/cleanscrape/google-jobs-scraper). Do not treat skill installation, a saved API token or an account's free allowance as permission to spend.
 
