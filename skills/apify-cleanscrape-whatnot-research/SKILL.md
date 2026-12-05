@@ -48,7 +48,7 @@ No login or Whatnot account is used, and none should be requested. Do not promis
 
 ## Cost and permission
 
-Reference base price: $2 per 1,000 listings or shows saved, $1 per 1,000 show items. No startup event; platform usage and the proxy are included. The 73-listing example above cost about $0.15. Saved rows remain billable if collection later stops.
+Reference base price: $2 per 1,000 listings or shows saved, $1 per 1,000 show items. Since November 28, 2026, a monitoring search (`onlyNew` on) that finds nothing new costs $2 per 1,000 checks (Bronze $1.80, Silver $1.70, Gold and higher $1.60); searches that save rows and runs without monitoring have no such charge. No startup event; platform usage and the proxy are included. The 73-listing example above cost about $0.15. Saved rows remain billable if collection later stops.
 
 Check the current [Pricing tab](https://apify.com/cleanscrape/whatnot-scraper). Do not treat skill installation, a saved API token or an account's free allowance as permission to spend.
 
