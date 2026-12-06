@@ -51,7 +51,7 @@ For a zero-cost analysis, use local exports only. Do not start cloud runs, build
 5. Download the default dataset through `GET /v2/datasets/{defaultDatasetId}/items?format=json&offset=0&limit=1000`, paginating when necessary. Read `GET /v2/key-value-stores/{defaultKeyValueStoreId}/records/SUMMARY`.
 6. Preserve partial results and report their limits. Do not silently raise the budget, create a schedule or retry an interrupted run.
 
-The public examples show typical setups: [ATP and WTA top 100](https://apify.com/cleanscrape/tennis-rankings-scraper/examples/atp-wta-top-100-rankings), [two players in the ranking and the race](https://apify.com/cleanscrape/tennis-rankings-scraper/examples/player-ranking-and-race-position), [all US players](https://apify.com/cleanscrape/tennis-rankings-scraper/examples/tennis-rankings-by-country) and [the doubles team races](https://apify.com/cleanscrape/tennis-rankings-scraper/examples/doubles-team-race-rankings). This skill is guidance, not a technical spending sandbox; the real client must apply spending controls.
+The public examples show typical setups: [ATP and WTA top 100](https://apify.com/cleanscrape/tennis-rankings-scraper/examples/atp-wta-top-100-rankings), [two players in the ranking and the race](https://apify.com/cleanscrape/tennis-rankings-scraper/examples/player-ranking-and-race-position) and [all US players](https://apify.com/cleanscrape/tennis-rankings-scraper/examples/tennis-rankings-by-country). This skill is guidance, not a technical spending sandbox; the real client must apply spending controls.
 
 ## Read the output correctly
 
