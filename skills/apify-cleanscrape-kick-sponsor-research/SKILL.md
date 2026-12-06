@@ -55,7 +55,7 @@ For a zero-cost analysis, use local exports only. Do not start cloud runs, build
 5. Download sponsorship rows from `GET /v2/datasets/{defaultDatasetId}/items?format=json&offset=0&limit=1000`, paginating when necessary. Channels, live streams and the brand summary are in their own datasets: read their ids from the run's `storageIds.datasets` (`channels`, `streams`, `brands`). Read `GET /v2/key-value-stores/{defaultKeyValueStoreId}/records/SUMMARY`.
 6. Preserve partial results and report their limits. Do not silently raise the budget, create a schedule or retry an interrupted run.
 
-Ready-made examples: [energy drink and gaming brand sponsors](https://apify.com/cleanscrape/kick-sponsor-tracker/examples/kick-gaming-brand-sponsors), [a streamer's sponsors and promo codes](https://apify.com/cleanscrape/kick-sponsor-tracker/examples/kick-streamer-sponsors-promo-codes) and [monitor new sponsorships](https://apify.com/cleanscrape/kick-sponsor-tracker/examples/monitor-new-kick-sponsorships). This skill is guidance, not a technical spending sandbox; the real client must apply spending controls.
+Ready-made examples: [energy drink and gaming brand sponsors](https://apify.com/cleanscrape/kick-sponsor-tracker/examples/kick-gaming-brand-sponsors) and [a streamer's sponsors and promo codes](https://apify.com/cleanscrape/kick-sponsor-tracker/examples/kick-streamer-sponsors-promo-codes). This skill is guidance, not a technical spending sandbox; the real client must apply spending controls.
 
 ## Read the output correctly
 
