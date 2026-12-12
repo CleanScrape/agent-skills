@@ -63,7 +63,7 @@ For a zero-cost analysis, use local exports only. Do not start cloud runs, build
 5. Download listings from `GET /v2/datasets/{defaultDatasetId}/items?format=json&offset=0&limit=1000`, paginating when necessary. Shows and show items are in their own datasets: read their ids from the run's `storageIds.datasets` (`shows`, `showItems`). Read `GET /v2/key-value-stores/{defaultKeyValueStoreId}/records/SUMMARY`.
 6. Preserve partial results and report their limits. Do not silently raise the budget, create a schedule or retry an interrupted run.
 
-Ready-made examples to explain the form: [PSA 10 Charizard cards](https://apify.com/cleanscrape/whatnot-scraper/examples/psa-10-charizard-cards-whatnot), [new Pokémon booster box listings](https://apify.com/cleanscrape/whatnot-scraper/examples/new-pokemon-booster-box-listings) and [Pokémon card listings on Whatnot UK](https://apify.com/cleanscrape/whatnot-scraper/examples/uk-pokemon-card-listings-whatnot). This skill is guidance, not a technical spending sandbox; the real client must apply spending controls.
+Ready-made examples to explain the form: [PSA 10 Charizard cards](https://apify.com/cleanscrape/whatnot-scraper/examples/psa-10-charizard-cards-whatnot), [new Pokémon booster box listings](https://apify.com/cleanscrape/whatnot-scraper/examples/new-pokemon-booster-box-listings). This skill is guidance, not a technical spending sandbox; the real client must apply spending controls.
 
 ## Read the output correctly
 
