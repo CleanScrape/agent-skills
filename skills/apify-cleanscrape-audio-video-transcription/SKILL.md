@@ -56,7 +56,7 @@ Plan discounts apply (Bronze, Silver, Gold). Check the current [Pricing tab](htt
 5. Download the datasets with `GET /v2/datasets/{id}/items?format=json&offset=0&limit=1000` (repeat with a higher offset) and read `SUMMARY` from the run's default key-value store. The run's status message says what was saved, left out or not read.
 6. Preserve partial results and report their limits. Do not silently raise the budget, create a schedule or retry an interrupted run.
 
-Public examples with their inputs: [Turn a video into text and SRT subtitles](https://apify.com/cleanscrape/audio-video-transcription-whisper/examples/video-to-text-and-subtitles), [Transcribe audio with Whisper large-v3-turbo](https://apify.com/cleanscrape/audio-video-transcription-whisper/examples/transcribe-audio-whisper-large-v3-turbo), [Transcribe several audio files in one run](https://apify.com/cleanscrape/audio-video-transcription-whisper/examples/transcribe-several-audio-files).
+Public examples with their inputs: [Turn a video into text and SRT subtitles](https://apify.com/cleanscrape/audio-video-transcription-whisper/examples/video-to-text-and-subtitles), [Transcribe audio with Whisper large-v3-turbo](https://apify.com/cleanscrape/audio-video-transcription-whisper/examples/transcribe-audio-whisper-large-v3-turbo).
 
 ## Read the output correctly
 
