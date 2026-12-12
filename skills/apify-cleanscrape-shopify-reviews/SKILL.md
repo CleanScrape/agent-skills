@@ -1,13 +1,13 @@
 ---
 name: apify-cleanscrape-shopify-reviews
-description: Analyse Shopify product-review exports or collect public Judge.me, Okendo, Loox and Yotpo reviews with CleanScrape. Use for product feedback, recurring complaints, rating breakdowns and changes between saved exports. Separates grouped-product reviews from exact-product evidence. Not for Shopify App Store reviews or unsupported review providers.
+description: Analyse Shopify product-review exports or collect public Judge.me, Okendo, Loox, Yotpo and Stamped reviews with CleanScrape. Use for product feedback, recurring complaints, rating breakdowns and changes between saved exports. Separates grouped-product reviews from exact-product evidence. Not for Shopify App Store reviews or unsupported review providers.
 license: MIT
 compatibility: Requires local-file analysis tools. Fresh collection additionally requires the user's authorised Apify connection or HTTPS client and an approved positive spending limit.
 metadata:
   author: CleanScrape
   version: "0.1.0"
   category: research
-  keywords: "shopify reviews, judge.me, okendo, loox, yotpo, product feedback, ecommerce research"
+  keywords: "shopify reviews, judge.me, okendo, loox, yotpo, stamped, product feedback, ecommerce research"
 ---
 
 # Shopify product-review research
@@ -20,7 +20,7 @@ Maintained by [CleanScrape](https://apify.com/cleanscrape). **Commercial disclos
 
 Supply one to twenty Shopify product, collection or store URLs. Store and collection links discover product pages automatically, up to the documented 500-product source limit. The example demonstrates the input shape, not a guarantee of current storefront coverage. Supported public integrations are Judge.me and Okendo only. Do not claim support from a provider logo alone.
 
-Shopify App Store listings are outside scope. Store discovery does not promise every review or bypass unavailable product pages. Stamped and other unlisted providers are not supported; Loox and Yotpo work on standard Shopify product pages, while custom (headless) storefronts and Loox's newer store-wide widget are refused with a reason. Do not silently change the provider or use merchant credentials.
+Shopify App Store listings are outside scope. Store discovery does not promise every review or bypass unavailable product pages. Junip, Fera and other unlisted providers are not supported; Loox, Yotpo and Stamped work on standard Shopify product pages, while custom (headless) storefronts and Loox's newer store-wide widget are refused with a reason. Do not silently change the provider or use merchant credentials.
 
 `maxReviewsPerProduct` is how many reviews to inspect before rating filtering; `maxTotalReviews` caps total exported matches. The rating selector uses strings such as `"1"` and `"2"`, not numbers. Keep all five ratings for an unfiltered comparison. A low-star-only collection cannot estimate the overall low-star share.
 
@@ -69,7 +69,7 @@ Check the current [Actor Pricing tab](https://apify.com/cleanscrape/shopify-revi
 
 | Fields | Use |
 | --- | --- |
-| `recordKey`, `reviewId`, `provider`, `shopDomain` | Provider/shop/review identity; provider is `judge.me`, `okendo`, `loox` or `yotpo` |
+| `recordKey`, `reviewId`, `provider`, `shopDomain` | Provider/shop/review identity; provider is `judge.me`, `okendo`, `loox`, `yotpo` or `stamped`; `verifiedPurchase` is empty for Stamped rows |
 | `productUrl`, `productId`, `productName` | Requested page context |
 | `reviewedProductUrl`, `reviewedProductName`, `isGroupedReview`, `isBundleReview`, `reviewScope` | Product attribution and grouping evidence |
 | `rating`, `title`, `body`, `merchantReply`, `mediaUrls` | Public feedback; a ratings-only review can be valid |
