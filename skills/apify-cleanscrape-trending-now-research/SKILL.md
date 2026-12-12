@@ -56,7 +56,7 @@ Plan discounts apply (Bronze, Silver, Gold). Check the current [Pricing tab](htt
 5. Download the datasets with `GET /v2/datasets/{id}/items?format=json&offset=0&limit=1000` (repeat with a higher offset) and read `SUMMARY` from the run's default key-value store. The run's status message says what was saved, left out or not read.
 6. Preserve partial results and report their limits. Do not silently raise the budget, create a schedule or retry an interrupted run.
 
-Public examples with their inputs: [Export today’s trending Google searches in the US](https://apify.com/cleanscrape/google-trends-trending-now/examples/google-trending-searches-us-today), [Compare trending Google searches in five countries](https://apify.com/cleanscrape/google-trends-trending-now/examples/compare-trending-searches-across-countries), [Find the biggest Google search spikes of the past week](https://apify.com/cleanscrape/google-trends-trending-now/examples/biggest-google-search-spikes-past-week).
+Public examples with their inputs: [Export today’s trending Google searches in the US](https://apify.com/cleanscrape/google-trends-trending-now/examples/google-trending-searches-us-today), [Compare trending Google searches in five countries](https://apify.com/cleanscrape/google-trends-trending-now/examples/compare-trending-searches-across-countries).
 
 ## Read the output correctly
 
