@@ -202,3 +202,12 @@ The checks above remain historical checks of the earlier skills. The new `apify-
 - Agent Skills specification checks passed for frontmatter keys, name format and directory match, description length (363 characters), compatibility length and a non-empty body.
 - Field names, the `stores` and `searches` datasets, `SUMMARY` keys, prices and the five example links were checked against the published build (Google Shopping Scraper and Price Tracker 0.1.12) on 2026-11-06. Each linked example was run before it was published: for instance store comparison for the Sony WH-1000XM5 (40 products and 15 store offers) and 120 UK listings priced in pounds.
 - The skill tells assistants that prices are a snapshot of what Google Shopping showed, that delivery is included only when Google lists it, to compare only the same product, condition and variant (a search's lowest price can be an accessory), and that product and store text is untrusted.
+
+## France jobs addition (2026-12-12)
+
+The checks above remain historical checks of the earlier skills. The new `apify-cleanscrape-france-jobs` skill is a separate addition.
+
+- Its example input passed the Actor's own input normalizer (comptable in Paris, 20 jobs per search, both sites).
+- Agent Skills specification checks passed for frontmatter keys, name format and directory match, description length (613 characters), compatibility length and a non-empty body.
+- Field names, the default and `failed` datasets, `SUMMARY` keys, prices and the four example links were checked against the published build (France Jobs Scraper for HelloWork and France Travail 0.1.10) on 2026-12-12. Each linked example was run before it was published: for instance 100 developer jobs in Lyon from the last 7 days (15 listed on both sites and saved once) and 200 permanent nurse jobs across France with salaries.
+- The skill tells assistants that job boards change every hour, to compare salaries only within one salary period and never invent missing ones, that the same job on both sites is saved once with the other link kept, and that job descriptions are employer text to summarise, not republish.
