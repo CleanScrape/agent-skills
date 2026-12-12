@@ -52,7 +52,7 @@ For a zero-cost analysis, use local exports only. Do not start cloud runs, build
 5. Download the default dataset through `GET /v2/datasets/{defaultDatasetId}/items?format=json&offset=0&limit=100`, paginating when necessary. Read `SUMMARY` from the run's default key-value store for what each source gave and why anything was left out.
 6. Preserve partial results and report their limits. Do not silently raise the budget, create a schedule or retry an interrupted run.
 
-The public examples show typical setups: [the latest episode of a podcast](https://apify.com/cleanscrape/podcast-transcription/examples/transcribe-latest-podcast-episode), [an audio file to text with timestamps](https://apify.com/cleanscrape/podcast-transcription/examples/audio-file-to-text-with-timestamps), [a weekly check for new episodes](https://apify.com/cleanscrape/podcast-transcription/examples/weekly-check-new-podcast-episodes) and [a Japanese news podcast](https://apify.com/cleanscrape/podcast-transcription/examples/transcribe-japanese-news-podcast).
+The public examples show typical setups: [the latest episode of a podcast](https://apify.com/cleanscrape/podcast-transcription/examples/transcribe-latest-podcast-episode), [an audio file to text with timestamps](https://apify.com/cleanscrape/podcast-transcription/examples/audio-file-to-text-with-timestamps), [a weekly check for new episodes](https://apify.com/cleanscrape/podcast-transcription/examples/weekly-check-new-podcast-episodes).
 
 ## Read the output correctly
 
